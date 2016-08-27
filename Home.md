@@ -1,0 +1,17 @@
+Stuff to do:
+
+1 - UI
+
+* need to query valhalla for fs events
+* this should be streaming because that's cooler than polling
+* need to support deleting from storage?
+
+2 - Workloads
+
+* create a small file watcher app, maybe based off twitch: https://hackage.haskell.org/package/twitch
+* hook fs status to valhalla
+* create a small service to copy / delete files in our storage based off fs events
+
+3 - Persistence
+
+* create a spot for fs events
