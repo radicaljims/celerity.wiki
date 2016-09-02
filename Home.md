@@ -11,6 +11,7 @@ Stuff to do:
 * create a small file watcher app, maybe based off twitch: https://hackage.haskell.org/package/twitch
 * hook fs status to valhalla
 * create a small service to copy / delete files in our storage based off fs events
+* create a watchd that spins up and monitors directory watchers
 
 3 - Persistence
 
