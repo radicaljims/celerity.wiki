@@ -12,6 +12,7 @@ Stuff to do:
 * hook fs status to valhalla
 * create a small service to copy / delete files in our storage based off fs events
 * create a watchd that spins up and monitors directory watchers
+* store a timestamp with the event log! Have the DB insert that?
 
 3 - Persistence
 
