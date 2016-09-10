@@ -1,4 +1,4 @@
-**Up next: watchd**
+**Up next: [uatu](https://github.com/radicaljims/celerity/wiki/uatu)**
 
 Stuff to do:
 
