@@ -15,6 +15,8 @@ Stuff to do:
 * create a small service to copy / delete files in our storage based off fs events
 * create a watchd that spins up and monitors directory watchers
 * store a timestamp with the event log! Have the DB insert that?
+* incorporate elm-export
+* fork servant-elm and update it's version number?
 
 3 - Persistence
 
