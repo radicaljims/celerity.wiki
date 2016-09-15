@@ -7,7 +7,7 @@ Stuff to do:
 * need to query valhalla for fs events
 * this should be streaming because that's cooler than polling
 * need to support deleting from storage?
-*** incorporate elm-mdl?**
+* **incorporate elm-mdl?**
 
 2 - Workloads
 
