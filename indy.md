@@ -4,6 +4,9 @@ I think the API it will provide will be something like:
 
  GETs
 
+ - /fsevents
+   Raw stream of FS events
+
  - /directories
    A list of currently watched directories
 
