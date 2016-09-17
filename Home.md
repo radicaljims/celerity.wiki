@@ -1,4 +1,4 @@
-**Up next: [uatu](https://github.com/radicaljims/celerity/wiki/uatu)**
+**Up next: [uatu](https://github.com/radicaljims/celerity/wiki/uatu), [indy](https://github.com/radicaljims/celerity/wiki/indy)**
 
 Stuff to do:
 
