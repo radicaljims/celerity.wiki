@@ -10,21 +10,21 @@ I think the API it will provide will be something like:
  - /directories
    A list of currently watched directories
 
- - /$directory/files
+ - /status/$directory
    The last modified state of all the files in $directory
 
- - /$directory/$file
+ - /history/$path
    The complete fsevent history of $file
 
- - /$directory/$file/$timestamp
+ - /contents/$path/$timestamp
     The contents of the file at $timestamp
 
  POSTs
 
- - /$directory
+ - /history/$directory
    Starts watching directory
 
  DELETEs
 
- - /$directory
+ - /history/$directory
    Stop watching directory
