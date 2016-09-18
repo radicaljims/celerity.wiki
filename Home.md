@@ -8,6 +8,7 @@ Stuff to do:
 * this should be streaming because that's cooler than polling
 * need to support deleting from storage?
 * **incorporate elm-mdl?**
+* see how elm-style and elm-mdl work together (or don't)
 
 2 - Workloads
 
