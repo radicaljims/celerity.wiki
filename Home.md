@@ -19,6 +19,7 @@ Stuff to do:
 * store a timestamp with the event log! Have the DB insert that?
 * incorporate elm-export
 * fork servant-elm and update it's version number?
+* get FS statistics (size, file count, etc)
 
 3 - Persistence
 
