@@ -9,6 +9,7 @@ Stuff to do:
 * need to support deleting from storage?
 * see how elm-style and elm-mdl work together (or don't)
 * integrate the types / apis servant-elm is now generating for us
+* servant-elm doesn't support elm 0.17 currently, but it looks like it might soon? Need to check periodically
 
 2 - Workloads
 
