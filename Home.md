@@ -4,7 +4,7 @@ Stuff to do:
 
 1 - UI
 
-* need to split things out into multiple models
+* need to cleanup the new components
 * need to clean up css and try to get it to actually cascade in a useful way
 * need to query indy for fs events
 * this should be streaming because that's cooler than polling
