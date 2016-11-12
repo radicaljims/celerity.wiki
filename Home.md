@@ -2,6 +2,9 @@
 
 Stuff to do:
 
+* put uatu inside a docker container; the new regime is that they register with indy
+* probably not going to worry about auth / multitenancy, but should look into mocking servant auth endpoints anyway
+
 1 - UI
 
 * need to cleanup the new components
