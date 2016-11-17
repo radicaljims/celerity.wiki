@@ -2,6 +2,8 @@
 
 Stuff to do:
 
+* Here are some things to do that are pretty quick and have good value
+  - logging for indy / uatu
 * the biggest thing is tying the knots back up between indy and valhalla, but that's annoying enough that I need to break it down into tasks like such:
   - validate / fix posting events from indy into fsevents
   - added in a bunch of POST endpoints for things like watcheddirectories, status, history; need to refine those and consider which of them should just be computed from fsevents (for example)
