@@ -2,6 +2,9 @@
 
 Stuff to do:
 
+* the biggest thing is tying the knots back up between indy and valhalla, but that's annoying enough that I need to break it down into tasks like such:
+  - validate / fix posting events from indy into fsevents
+  - added in a bunch of POST endpoints for things like watcheddirectories, status, history; need to refine those and consider which of them should just be computed from fsevents (for example)
 * put uatu inside a docker container; the new regime is that they register with indy
 * probably not going to worry about auth / multitenancy, but should look into mocking servant auth endpoints anyway
 
